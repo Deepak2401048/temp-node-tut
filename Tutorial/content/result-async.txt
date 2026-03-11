@@ -1,0 +1,1 @@
+Here is the result : Hello It's my First text file., Hello it's the second file.
