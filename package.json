@@ -4,14 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start":" node ap.js",
+    "dev" : "nodemon ap.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "bootstrap": "^5.3.8",
-    "lodash": "^4.17.23"
+    "lodash": "^4.17.23",
+    "nodemon": "^3.1.14"
   }
 }
